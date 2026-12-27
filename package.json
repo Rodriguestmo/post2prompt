@@ -8,6 +8,6 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "test": "node --test",
-    "zip": "mkdir -p dist && rm -f dist/post2prompt.zip && cd extension && zip -qr -X ../dist/post2prompt.zip . -x '.*'"
+    "zip": "rm -rf dist && mkdir -p dist && cp -R extension dist/post2prompt && cp LICENSE dist/post2prompt && cd dist && zip -qr -X post2prompt.zip post2prompt -x '*.DS_Store'"
   }
 }

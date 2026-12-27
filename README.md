@@ -1,8 +1,12 @@
 # Post2Prompt
 
+[Português](README.pt-BR.md)
+
 A Chrome extension that turns X (Twitter) posts, threads and articles into clean Markdown, saves the file and opens it in Claude, Claude Code or Codex with your prompt already typed in.
 
 Free and open source under the [MIT License](LICENSE): use it, copy it, change it, sell it. No account, no analytics, no dependencies and no build step.
+
+![The Post2Prompt menu open on a demo post](docs/screenshot.png)
 
 ## What it does
 
@@ -16,11 +20,14 @@ Free and open source under the [MIT License](LICENSE): use it, copy it, change i
 
 ## Install
 
-1. [Download the ZIP](https://github.com/Rodriguestmo/post2prompt/archive/refs/heads/main.zip) and unzip it, or clone this repository.
+1. Download [post2prompt.zip](https://github.com/Rodriguestmo/post2prompt/releases/latest/download/post2prompt.zip) and unzip it somewhere permanent. Chrome runs the extension from that folder, so do not delete it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the `extension` folder.
+3. Click **Load unpacked** and choose the `post2prompt` folder.
+4. Open any post on X and click the **M↓** button on the right edge. Reload X tabs that were already open.
 
 Requires Chrome 122 or newer.
+
+To update, download the new zip, replace the contents of the folder and click the reload icon on the extension's card.
 
 ## Privacy
 
