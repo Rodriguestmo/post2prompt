@@ -3,13 +3,14 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/20px Geist, system-ui, sans-serif; }
-h1 { margin: 0; font-size: 16px; line-height: 24px; font-weight: 600; }
+h1 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 16px; line-height: 24px; font-weight: 600; }
 p { margin: 0; }
 button, input, select, textarea { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--edge); border-radius: 6px; padding: 8px 12px; }
 button { cursor: pointer; text-align: left; }
 button:hover { background: var(--hover); }
 button:disabled { opacity: .5; cursor: default; }
-button.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+button.primary { background: #ff5a1f; color: #1b1310; border-color: #ff5a1f; font-weight: 600; }
+button.primary:hover { background: #ff7440; }
 button.text { padding: 4px 0; border: 0; background: none; color: var(--dim); text-decoration: underline; text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid #0070f3; outline-offset: 2px; }
 .dim { color: var(--dim); }

@@ -20,7 +20,8 @@
     button { all: unset; box-sizing: border-box; cursor: pointer; }
     button:focus-visible { outline: 2px solid #0070f3; outline-offset: -2px; }
     #tab { width: 40px; height: 40px; display: grid; place-items: center; touch-action: none; user-select: none;
-      background: var(--fg); color: var(--bg); border-radius: 8px 0 0 8px; font-weight: 600; }
+      background: #ff5a1f; border-radius: 10px 0 0 10px; }
+    #tab svg { width: 28px; height: 28px; pointer-events: none; }
     #tab[aria-busy=true] { opacity: .5; cursor: progress; }
     #panel, #note { position: absolute; right: 48px; background: var(--bg); border: 1px solid var(--edge); border-radius: 8px;
       box-shadow: 0 4px 16px rgb(0 0 0 / .16); }
@@ -41,10 +42,29 @@
   };
   const entry = (text, onclick, className = '') => create('button', { type: 'button', textContent: text, onclick, className });
 
+  // Same drawing as icons/icon.svg, without the background.
+  function mark() {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '12 14 104 104');
+    svg.setAttribute('aria-hidden', 'true');
+    const shapes = [
+      { d: 'M30 22h68a14 14 0 0 1 14 14v42a14 14 0 0 1-14 14H62L40 111V92H30a14 14 0 0 1-14-14V36a14 14 0 0 1 14-14z', fill: '#fff6ec' },
+      { d: 'M38 41l17 16-17 16', fill: 'none', stroke: '#1b1310' },
+      { d: 'M66 73h24', fill: 'none', stroke: '#ff5a1f' }
+    ];
+    for (const shape of shapes) {
+      const path = document.createElementNS(svg.namespaceURI, 'path');
+      const attributes = { ...shape, 'stroke-width': 11, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
+      for (const [name, value] of Object.entries(attributes)) path.setAttribute(name, value);
+      svg.append(path);
+    }
+    return svg;
+  }
+
   const settings = { button: true, buttonY: 0.75 };
   let hideNote;
 
-  const tab = create('button', { id: 'tab', type: 'button', textContent: 'M↓', title: 'Post2Prompt' });
+  const tab = create('button', { id: 'tab', type: 'button', title: 'Post2Prompt' }, [mark()]);
   const panel = create('div', { id: 'panel', hidden: true }, [
     ...ACTIONS.map(([action, text]) => entry(text, () => run(action))),
     create('hr'),

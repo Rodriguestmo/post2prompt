@@ -1,3 +1,5 @@
+<img src="docs/icon.svg" width="96" alt="">
+
 # Post2Prompt
 
 [Português](README.pt-BR.md)
@@ -23,11 +25,16 @@ Free and open source under the [MIT License](LICENSE): use it, copy it, change i
 1. Download [post2prompt.zip](https://github.com/Rodriguestmo/post2prompt/releases/latest/download/post2prompt.zip) and unzip it somewhere permanent. Chrome runs the extension from that folder, so do not delete it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the `post2prompt` folder.
-4. Open any post on X and click the **M↓** button on the right edge. Reload X tabs that were already open.
+4. Open any post on X and click the orange button on the right edge. Reload X tabs that were already open.
 
 Requires Chrome 122 or newer.
 
-To update, download the new zip, replace the contents of the folder and click the reload icon on the extension's card.
+### Good to know
+
+- **Developer mode has to stay on.** Post2Prompt is not on the Chrome Web Store, and Chrome only runs extensions from outside the store in this mode. Chrome may remind you about it when it starts.
+- **It does not update itself.** For a new version, download the new zip, replace the contents of the folder and click the reload icon on the extension's card. To hear about new versions, use **Watch > Custom > Releases** on this page.
+- **Shortcut does nothing?** Another extension may be using the same keys. Check `chrome://extensions/shortcuts`.
+- **"Open in" does nothing?** The app you chose has to be installed. Saving and copying work without any app.
 
 ## Privacy
 

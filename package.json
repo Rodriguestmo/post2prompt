@@ -1,6 +1,6 @@
 {
   "name": "post2prompt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Turn X posts, threads and articles into Markdown for your coding agent.",
   "license": "MIT",
