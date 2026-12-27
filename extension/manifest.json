@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Post2Prompt",
+  "version": "0.1.0",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "minimum_chrome_version": "122",
+  "permissions": ["activeTab", "clipboardWrite", "downloads", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_popup": "ui/popup.html", "default_title": "Post2Prompt" },
+  "options_ui": { "page": "ui/options.html", "open_in_tab": true },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*", "https://mobile.x.com/*", "https://mobile.twitter.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "commands": {
+    "save": { "suggested_key": { "default": "Alt+Shift+S" }, "description": "__MSG_commandSave__" },
+    "open": { "suggested_key": { "default": "Alt+Shift+A" }, "description": "__MSG_commandOpen__" }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "post2prompt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn X posts, threads and articles into Markdown for your coding agent.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "zip": "mkdir -p dist && rm -f dist/post2prompt.zip && cd extension && zip -qr -X ../dist/post2prompt.zip . -x '.*'"
+  }
+}

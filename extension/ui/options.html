@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Post2Prompt</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="options">
+<h1>Post2Prompt</h1>
+<p class="dim" data-text="optionsIntro"></p>
+<section>
+  <label for="folder" data-text="folderLabel"></label>
+  <input id="folder" type="text" spellcheck="false" autocomplete="off" aria-describedby="folder-help folder-error">
+  <p id="folder-help" class="dim" data-text="folderHelp"></p>
+  <p id="folder-error" class="bad" role="alert"></p>
+</section>
+<section>
+  <label for="prompt" data-text="promptLabel"></label>
+  <textarea id="prompt" rows="6" maxlength="3000" aria-describedby="prompt-help prompt-error"></textarea>
+  <p id="prompt-help" class="dim" data-text="promptHelp"></p>
+  <p id="prompt-error" class="bad" role="alert"></p>
+  <button id="prompt-reset" type="button" data-text="promptReset"></button>
+</section>
+<section>
+  <label for="app" data-text="appLabel"></label>
+  <select id="app">
+    <option value="claude">Claude</option>
+    <option value="terminal">Claude Code (terminal)</option>
+    <option value="codex">Codex</option>
+  </select>
+  <button id="shortcuts" type="button" data-text="shortcuts"></button>
+</section>
+<section>
+  <label class="check"><input id="thread" type="checkbox"> <span data-text="threadLabel"></span></label>
+  <label class="check"><input id="button" type="checkbox"> <span data-text="buttonSetting"></span></label>
+</section>
+<p id="status" role="status"></p>
+<script type="module" src="options.js"></script>
+</body>
+</html>
